@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR3l0156/v1
+canonical_location: https://kanripo.org/bkk/KR3l0156/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 志林新書一卷
+  identifiers:
+    krp: KR3l0156
+  tags:
+    kr-categories: KR3l
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR3l0156.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR3l0156_001.yaml, hash: 'sha256:0bcff3c7f384a047361c82de347d8f2b91cb4878f7942a45a487632dfb43a32c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3l0156_001.markers.yaml, hash: 'sha256:1ee90d75b874d21f5a35fb58eed7d182a7019af5297a5dc7ecaaedcf5780c0fb'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3l0156_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 2790
+  label: 志林新書
+  type: section
+  level: 1
+hash: sha256:0c8276611c945dc1b8ef86ab87e914b2fc0615a9a1d004ef31af8cbb0c1952ee
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
