@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3l0156/v1
 canonical_location: https://kanripo.org/bkk/KR3l0156/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 志林新書一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3l0156_001.yaml, hash: 'sha256:8b5abc4961d6d036d484d046fa28965c9258017a8cfcefd72a73456d0986a3f9'}
+  - {seq: 1, filename: KR3l0156_001.yaml, hash: 'sha256:2fff1e1f8f6d274fa6e82f976f4984d83ccc8364fdb7f7ee6ab658307da9e609'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3l0156_001.markers.yaml, hash: 'sha256:d849002ca51e2d461f2d77225030211a434142fcffd99dc66470c8bce73b2f3d'}
+  - {seq: 1, role: markers, filename: assets/KR3l0156_001.markers.yaml, hash: 'sha256:e2a7e9c0eceafcff020f9168a2c1546f65b1eaf66be32fadd82be14f2855d6d1'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 志林新書
   type: section
   level: 1
-hash: sha256:d030878358534d68ef090ce19b6274d5bb67efc6c90a5758c393ace095de1cee
+hash: sha256:d0db486be9261ab3cfb9f123dcdf95afe17833743f045dd77c0c84bc738c8a9e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
